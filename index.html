@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Railton Vasconcelos — Backend, Dados e Infraestrutura</title>
+  <meta name="description" content="Portfólio de Railton Vasconcelos: Backend Engineer, Data Engineer e Infraestrutura/DevOps em Fortaleza, CE. Projetos públicos e case studies de sistemas em produção.">
+  <meta property="og:title" content="Railton Vasconcelos — Backend, Dados e Infraestrutura">
+  <meta property="og:description" content="APIs resilientes, pipelines de dados em escala e infraestrutura self-hosted. Projetos públicos e case studies de arquitetura.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#topo">Railton Vasconcelos</a>
+      <nav class="nav" aria-label="Navegação principal">
+        <a href="#projetos">Projetos</a>
+        <a href="#experiencia">Experiência</a>
+        <a href="#stack">Stack</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="topo">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h1>Railton Vasconcelos</h1>
+          <p class="hero-role">Engenharia de Backend, Dados e Infraestrutura</p>
+          <p class="hero-lead">
+            Graduando em Física na UFC e técnico em informática em Fortaleza, CE.
+            Construo APIs resilientes, pipelines de dados em alta volumetria e plataformas
+            self-hosted com foco em segurança, automação e operação previsível.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projetos">Ver projetos</a>
+            <a class="btn btn-ghost" href="https://github.com/railton-vasconcelos" target="_blank" rel="noopener">GitHub</a>
+            <a class="btn btn-ghost" href="https://www.linkedin.com/in/railton-vasconcelos" target="_blank" rel="noopener">LinkedIn</a>
+          </div>
+        </div>
+        <aside class="hero-summary" aria-label="Resumo rápido">
+          <div class="summary-item">
+            <span class="summary-label">Base</span>
+            <strong>Fortaleza, CE · Brasil</strong>
+          </div>
+          <div class="summary-item">
+            <span class="summary-label">Foco atual</span>
+            <strong>ATLab / DC-UFC (Infraestrutura &amp; P&amp;D)</strong>
+          </div>
+          <div class="summary-item">
+            <span class="summary-label">Escala vivida</span>
+            <strong>+130M clientes · GMV &gt; R$ 310 bi/ano</strong>
+          </div>
+          <div class="summary-item">
+            <span class="summary-label">Repositórios</span>
+            <strong>5 abertos + 3 case studies privados</strong>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="projetos" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Projetos e case studies</h2>
+            <p class="section-sub">
+              Código aberto disponível no GitHub. Sistemas em produção ou institucionais permanecem
+              privados, com documentação de arquitetura e walkthrough sob solicitação.
+            </p>
+          </div>
+          <div class="filter-bar" role="tablist" aria-label="Filtrar projetos">
+            <button class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true">Todos</button>
+            <button class="filter-btn" data-filter="public" role="tab" aria-selected="false">Públicos</button>
+            <button class="filter-btn" data-filter="private" role="tab" aria-selected="false">Case studies</button>
+          </div>
+        </div>
+
+        <div id="projects-grid" class="projects-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section id="experiencia" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Experiência profissional</h2>
+            <p class="section-sub">Trajetória entre pesquisa em infraestrutura, engenharia de dados em nuvem e bancos de dados.</p>
+          </div>
+        </div>
+
+        <ol class="timeline">
+          <li class="timeline-item">
+            <div class="timeline-period">2026 — atual</div>
+            <div class="timeline-body">
+              <h3>Bolsista de Infraestrutura · ATLab (DC/UFC)</h3>
+              <p>
+                Provisionamento e operação com Proxmox VE, Docker, MicroK8s e Terraform; NetBox como
+                fonte de verdade de rede; proxies reversos TLS, VPNs mesh (Tailscale e OpenVPN), SSO
+                com Authentik, observabilidade com Prometheus e Grafana e inferência LLM on-premise com Ollama.
+              </p>
+            </div>
+          </li>
+          <li class="timeline-item">
+            <div class="timeline-period">2024 — 2026</div>
+            <div class="timeline-body">
+              <h3>Estagiário em Engenharia de Dados · Rock Encantech</h3>
+              <p>
+                Atuação em Data Lake multi-cloud (AWS S3, Glue, EMR, Athena, DynamoDB; GCP e Azure),
+                orquestração com Airflow e Step Functions, Databricks na arquitetura Medalhão
+                (Bronze/Silver/Gold + Asset Bundles), fluxos legados em Scala/Jenkins e resposta a
+                incidentes sob SLAs críticos.
+              </p>
+            </div>
+          </li>
+          <li class="timeline-item">
+            <div class="timeline-period">2023</div>
+            <div class="timeline-body">
+              <h3>Estagiário de TI · ATLab (DC/UFC)</h3>
+              <p>Suporte técnico a pesquisadores, manutenção de hardware, administração Linux e rede local.</p>
+            </div>
+          </li>
+          <li class="timeline-item">
+            <div class="timeline-period">2022 — 2023</div>
+            <div class="timeline-body">
+              <h3>Desenvolvedor de Banco de Dados · Escola do PRECE</h3>
+              <p>Modelagem PostgreSQL e MongoDB, rotinas automatizadas de atualização, SQL analítico e painéis em Power BI.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="stack" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Stack técnica</h2>
+            <p class="section-sub">Ferramentas usadas no dia a dia para construir, testar e manter serviços em produção.</p>
+          </div>
+        </div>
+
+        <div class="stack-grid">
+          <div class="stack-group">
+            <h3>Linguagens</h3>
+            <ul>
+              <li>Python</li>
+              <li>Go</li>
+              <li>TypeScript</li>
+              <li>Scala</li>
+              <li>SQL</li>
+              <li>Bash</li>
+            </ul>
+          </div>
+          <div class="stack-group">
+            <h3>Backend e Web</h3>
+            <ul>
+              <li>FastAPI</li>
+              <li>Django</li>
+              <li>Go Fiber</li>
+              <li>React</li>
+              <li>HTMX</li>
+              <li>Tailwind CSS</li>
+              <li>Capacitor</li>
+              <li>xterm.js</li>
+            </ul>
+          </div>
+          <div class="stack-group">
+            <h3>Dados e Cloud</h3>
+            <ul>
+              <li>AWS (S3, Glue, EMR, Athena)</li>
+              <li>Databricks</li>
+              <li>Apache Spark</li>
+              <li>Airflow</li>
+              <li>Step Functions</li>
+              <li>Arquitetura Medalhão</li>
+              <li>PostgreSQL</li>
+              <li>Redis &amp; MinIO</li>
+            </ul>
+          </div>
+          <div class="stack-group">
+            <h3>Infraestrutura e Operação</h3>
+            <ul>
+              <li>Docker</li>
+              <li>MicroK8s</li>
+              <li>Proxmox VE</li>
+              <li>Terraform</li>
+              <li>Caddy &amp; Nginx</li>
+              <li>Tailscale &amp; OpenVPN</li>
+              <li>Authentik (OIDC)</li>
+              <li>Prometheus &amp; Grafana</li>
+              <li>GitHub Actions</li>
+              <li>Ollama</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contato" class="section section-alt">
+      <div class="container contact-box">
+        <div>
+          <h2>Vamos conversar</h2>
+          <p class="section-sub">
+            Aberto a oportunidades em backend, engenharia de dados e infraestrutura — e disponível
+            para demonstração ao vivo dos sistemas privados.
+          </p>
+        </div>
+        <div class="contact-actions">
+          <a class="btn btn-primary" href="mailto:railton.vasconcelos14@gmail.com">railton.vasconcelos14@gmail.com</a>
+          <a class="btn btn-ghost" href="https://www.linkedin.com/in/railton-vasconcelos" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn btn-ghost" href="https://github.com/railton-vasconcelos" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>Railton Vasconcelos · Fortaleza, CE</span>
+      <span>Bacharelado em Física (UFC) · Técnico em Informática</span>
+    </div>
+  </footer>
+
+  <dialog id="case-dialog" class="case-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-header">
+      <div>
+        <span id="dialog-badge" class="badge badge-private">Case study privado</span>
+        <h3 id="dialog-title"></h3>
+      </div>
+      <button id="dialog-close" class="icon-btn" type="button" aria-label="Fechar case study">&times;</button>
+    </div>
+    <div id="dialog-body" class="dialog-body"></div>
+  </dialog>
+
+  <script src="app.js"></script>
+</body>
+</html>
